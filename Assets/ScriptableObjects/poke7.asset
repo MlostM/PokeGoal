@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e0beb89888643f4ba53942b6ef4b8f9, type: 3}
+  m_Name: poke7
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  playerName: Zawodnik7
+  portrait: {fileID: 3135031804991453060, guid: c4849c7012b62fc46beff45108a6994e, type: 3}
+  teamColor: {r: 1, g: 1, b: 1, a: 1}
+  maxHP: 100
+  currentHP: 0
+  speed: 50
+  shooting: 50
+  passing: 50
+  dribbling: 50
+  defense: 50
+  tackleStrength: 50
+  tackleCooldown: 2
+  level: 1
+  experience: 0
+  experienceToNextLevel: 100
